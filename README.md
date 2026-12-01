@@ -1,7 +1,7 @@
-<!-- Profile README for github.com/shaithereal. Animated parts are hosted SVGs (capsule-render, readme-typing-svg). -->
+<!-- Profile README for github.com/shaithereal. assets/header.svg is the drifting-car header (SMIL animation); other animated parts are hosted SVGs. -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=therealshai&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=building%20AI%20that%20listens%20first&descSize=18&descAlignY=58" alt="therealshai" width="100%" />
+  <img src="assets/header.svg" alt="A car drifts across and therealshai appears from the smoke" width="100%" />
 </p>
 
 <p align="center">
