@@ -20,10 +20,10 @@
 
 ```python
 class TheRealShai:
-    building  = "MindBridge 🧠  a private, on-device mental wellbeing companion"
+    building  = "MindBridge 🧠 private, on-device wellbeing AI"
     stack     = ["Python", "PyTorch", "FastAPI", "Hugging Face", "JavaScript"]
     into      = ["safety-first AI", "NLP for Hinglish & Tamil", "LoRA fine-tuning"]
-    fun_fact  = "fine-tuned a 1.5B LLM on a laptop GPU and kept the PC awake doing it"
+    fun_fact  = "fine-tunes LLMs on a 6 GB laptop GPU ⚡"
 
     def motto(self):
         return "false alarms are fine. misses are not."
