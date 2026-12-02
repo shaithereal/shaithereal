@@ -12,10 +12,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shaithereal&label=profile%20views&color=a855f7&style=for-the-badge" alt="Profile views" />
-</p>
-
 ---
 
 ### <img src="assets/emoji/alien_monster_3d.png" width="30" height="30" alt="" /> whoami
