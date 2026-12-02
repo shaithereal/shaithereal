@@ -1,4 +1,6 @@
-<!-- Profile README for github.com/shaithereal. assets/header.svg is the drifting-car header (SMIL animation); other animated parts are hosted SVGs. -->
+<!-- Profile README for github.com/shaithereal.
+     assets/header.svg (drifting car) and assets/stack.svg (3D tiles) are made by tools/make_header.py and tools/make_stack.py.
+     3D emoji, icon sources and licences: assets/licenses/README.md -->
 
 <p align="center">
   <img src="assets/header.svg" alt="A car drifts across and therealshai appears from the smoke" width="100%" />
@@ -16,7 +18,7 @@
 
 ---
 
-### 👾 whoami
+### <img src="assets/emoji/alien_monster_3d.png" width="30" height="30" alt="" /> whoami
 
 ```python
 class TheRealShai:
@@ -29,33 +31,24 @@ class TheRealShai:
         return "false alarms are fine. misses are not."
 ```
 
-### ⚡ Tech I work with
+### <img src="assets/emoji/high_voltage_3d.png" width="30" height="30" alt="" /> Tech I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,js,html,css,git,github,vscode,windows&perline=10" alt="Tech stack icons" />
+  <img src="assets/stack.svg" alt="Tech stack: Python, PyTorch, Hugging Face, FastAPI, ONNX, JavaScript, HTML, CSS, Git, GitHub, VS Code, Windows" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-
-### 🧠 Currently building: MindBridge
+### <img src="assets/emoji/brain_3d.png" width="30" height="30" alt="" /> Currently building: MindBridge
 
 > An AI companion for everyday stress that runs **entirely on its own server**: no external AI API, and no message text leaves it.
 > Rules plus an on-device risk model watch for crisis signs; crisis replies and helpline numbers are fixed, never generated.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-prototype-a855f7?style=flat-square" alt="Status: prototype" />
-  <img src="https://img.shields.io/badge/privacy-on--device-22c55e?style=flat-square" alt="Privacy: on-device" />
-  <img src="https://img.shields.io/badge/languages-English%20%7C%20Hinglish%20%7C%20Tamil-f59e0b?style=flat-square" alt="Languages" />
+  <img src="https://img.shields.io/badge/status-prototype-a855f7?style=for-the-badge" alt="Status: prototype" />
+  <img src="https://img.shields.io/badge/privacy-on--device-22c55e?style=for-the-badge" alt="Privacy: on-device" />
+  <img src="https://img.shields.io/badge/languages-English%20%7C%20Hinglish%20%7C%20Tamil-f59e0b?style=for-the-badge" alt="Languages: English, Hinglish, Tamil" />
 </p>
 
-### 📈 Activity
+### <img src="assets/emoji/chart_increasing_3d.png" width="30" height="30" alt="" /> Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=shaithereal&theme=tokyonight&hide_border=true&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub streak" />
@@ -67,6 +60,11 @@ class TheRealShai:
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shaithereal/shaithereal/output/github-snake.svg" />
     <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/shaithereal/shaithereal/output/github-snake.svg" />
   </picture>
+</p>
+
+<p align="center">
+  <img src="assets/emoji/racing_car_3d.png" width="44" height="44" alt="" /><br />
+  <sub>thanks for stopping by · drive safe</sub>
 </p>
 
 <p align="center">
